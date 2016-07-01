@@ -1,2 +1,3 @@
-1. World Generation
-2. Getting Started
+* Getting Started
+** Research Table
+* World Generation
