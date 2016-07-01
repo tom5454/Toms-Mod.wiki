@@ -1,3 +1,3 @@
 * Getting Started
-** Research Table
+ * Research Table
 * World Generation
