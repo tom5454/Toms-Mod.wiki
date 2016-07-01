@@ -2,3 +2,4 @@
  * [Research Table](https://github.com/tom5454/Toms-Mod/wiki/Research-Table)
 * World Generation
  * [Oil Lake](https://github.com/tom5454/Toms-Mod/wiki/Oil-Lake)
+ * [Rubber Tree](https://github.com/tom5454/Toms-Mod/wiki/Rubber-Tree)
