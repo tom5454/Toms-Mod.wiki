@@ -5,7 +5,7 @@ Each research requires some research materials to submit and it takes time to co
 All the completed researches are saved to the player's name.
 **Gui:**
 ![Research Table Gui Slots](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchTableGui.png)
-1. Ink Slot
+1. Ink Slot<br>
 2. Paper Slot
 3. Big Note Book Slot
 4. Note Book Slot
