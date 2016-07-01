@@ -1,3 +1,3 @@
 * Getting Started
- * Research Table
+ * [Research Table](https://github.com/tom5454/Toms-Mod/wiki/Research-Table)
 * World Generation
