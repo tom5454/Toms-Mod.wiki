@@ -5,3 +5,4 @@
  * [Oil Lake](https://github.com/tom5454/Toms-Mod/wiki/Oil-Lake)
  * [Rubber Tree](https://github.com/tom5454/Toms-Mod/wiki/Rubber-Tree)
  * [Ores](https://github.com/tom5454/Toms-Mod/wiki/Ores)
+* [Curse Forge Page](http://minecraft.curseforge.com/projects/toms-mod)
