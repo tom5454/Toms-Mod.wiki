@@ -1,3 +1,4 @@
+* [Home](https://github.com/tom5454/Toms-Mod/wiki)
 * Getting Started
  * [Research Table](https://github.com/tom5454/Toms-Mod/wiki/Research-Table)
 * World Generation
