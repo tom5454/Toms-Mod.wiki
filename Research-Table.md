@@ -14,4 +14,5 @@ All the completed researches are saved to the player's name.<br>
 7. Crafting Grid<br>
 8. Crafting Output<br>
 9. Crafting Secondary Output<br>
+**Researching:**
 ![Research](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/research.png)
