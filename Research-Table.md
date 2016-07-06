@@ -6,7 +6,7 @@ All the completed researches are saved to the player's name.<br>
 **Placement**:<br>
 Place down one research table block, and use an other one on it.
 ![Rsearch Table Placement](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchTablePlacement.png)
-1. Second table'll be placed there.
+1. Second table'll be placed there.<br>
 **Gui**:
 ![Research Table Gui Slots](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchTableGui.png)
 1. Ink Slot<br>
