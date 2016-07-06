@@ -1,6 +1,7 @@
 * [Home](https://github.com/tom5454/Toms-Mod/wiki)
 * Getting Started
  * [Research Table](https://github.com/tom5454/Toms-Mod/wiki/Research-Table)
+ * [Coke Oven](https://github.com/tom5454/Toms-Mod/wiki/Coke-Oven)
  * [Blast Furnace](https://github.com/tom5454/Toms-Mod/wiki/Blast-Furnace)
 * World Generation
  * [Oil Lake](https://github.com/tom5454/Toms-Mod/wiki/Oil-Lake)
