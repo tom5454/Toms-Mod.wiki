@@ -9,8 +9,8 @@ Place down one research table block, and use an other one on it.<br>
 1. Second table'll be placed there.<br>
 **Gui**:<br>
 ![Research Table Gui Slots](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchTableGui.png)<br>
-1. Ink Slot<br>
-2. Paper Slot<br>
+1. [Ink](http://minecraft.gamepedia.com/Ink_Sac) Slot<br>
+2. [Paper](http://minecraft.gamepedia.com/Paper) Slot<br>
 3. Big Note Book Slot<br>
 4. Note Book Slot<br>
 5. Research Informations<br>
