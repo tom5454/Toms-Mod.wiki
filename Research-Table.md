@@ -22,5 +22,6 @@ Place down one research table block, and use an other one on it.<br>
 Selecting a research:<br>
 1. Open up the research selection list<br>![Research List Button](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchListButton.png)<br>
 2. Choose the research.<br>![Research List](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchList.png)<br>
+3. If you have all the ingredients the 'Research' button'll show up.
 Research in progress:<br>
 ![Research](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/research.png)
