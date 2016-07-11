@@ -11,7 +11,7 @@ Place down one research table block, and use an other one on it.<br>
 ![Research Table Gui Slots](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchTableGui.png)<br>
 1. [Ink](http://minecraft.gamepedia.com/Ink_Sac) Slot<br>
 2. [Paper](http://minecraft.gamepedia.com/Paper) Slot<br>
-3. Big Note Book Slot<br>
+3. [Big Note Book](https://github.com/tom5454/Toms-Mod/wiki/Big-Note-Book) Slot<br>
 4. Note Book Slot<br>
 5. Research Informations<br>
 6. Research Items<br>
