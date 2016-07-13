@@ -23,4 +23,9 @@ Selecting a research:<br>
 1. Open up the research selection list<br>![Research List Button](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchListButton.png)<br>
 2. Choose the research.<br>![Research List](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchList.png)<br>
 3. If you have all the ingredients the 'Research' button'll show up.<br>
-![Research](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/research.png)
+![Research](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/research.png)<br>
+## Scanning
+***
+Some researches requires an Analysis of specified blocks. Use the magnifying glass to gather this information from the blocks. All the scanning information'll be saved the the Note Book.<br>
+![Scanning](http://media-elerium.cursecdn.com/attachments/37/110/scanning.png)<br>
+Put the Note Book into the Note Book Slot in the Research Table, and press the up arrow button to copy all he information to the Big Note Book.
