@@ -7,6 +7,7 @@
  * [Blast Furnace](https://github.com/tom5454/Toms-Mod/wiki/Blast-Furnace)
 * Items
  * [Big Note Book](https://github.com/tom5454/Toms-Mod/wiki/Big-Note-Book)
+* [Energy System](https://github.com/tom5454/Toms-Mod/wiki/Energy-System)
 * World Generation
  * [Oil Lake](https://github.com/tom5454/Toms-Mod/wiki/Oil-Lake)
  * [Rubber Tree](https://github.com/tom5454/Toms-Mod/wiki/Rubber-Tree)
