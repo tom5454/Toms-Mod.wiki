@@ -28,4 +28,4 @@ Selecting a research:<br>
 ## Scanning
 Some researches requires an Analysis of specified blocks. Use the magnifying glass to gather this information from the block. All the scanning information'll be saved the the Note Book.<br>
 ![Scanning](http://media-elerium.cursecdn.com/attachments/37/110/scanning.png)<br>
-Put the Note Book into the Note Book Slot in the Research Table, and press the up arrow button to copy all he information to the Big Note Book.
+Put the Note Book into the Note Book Slot in the Research Table, and press the up arrow button to copy all the information to the Big Note Book.
