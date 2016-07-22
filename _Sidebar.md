@@ -6,6 +6,7 @@
  * [Coke Oven](https://github.com/tom5454/Toms-Mod/wiki/Coke-Oven)
  * [Blast Furnace](https://github.com/tom5454/Toms-Mod/wiki/Blast-Furnace)
  * [Soldering Station](https://github.com/tom5454/Toms-Mod/wiki/Soldering-Station)
+ * [Steam Turbine](https://github.com/tom5454/Toms-Mod/wiki/Steam-Turbine)
 * Items
  * [Big Note Book](https://github.com/tom5454/Toms-Mod/wiki/Big-Note-Book)
 * [Energy System](https://github.com/tom5454/Toms-Mod/wiki/Energy-System)
