@@ -3,6 +3,7 @@
  * [Research Table](https://github.com/tom5454/Toms-Mod/wiki/Research-Table)
  * [Scanning](https://github.com/tom5454/Toms-Mod/wiki/Research-Table#scanning)
  * [Big Note Book](https://github.com/tom5454/Toms-Mod/wiki/Big-Note-Book)
+ * [Boiler](https://github.com/tom5454/Toms-Mod/wiki/Boiler)
  * [Coke Oven](https://github.com/tom5454/Toms-Mod/wiki/Coke-Oven)
  * [Blast Furnace](https://github.com/tom5454/Toms-Mod/wiki/Blast-Furnace)
 * World Generation
