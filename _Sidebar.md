@@ -8,6 +8,8 @@
 * Multiblocks
  * [Coke Oven](https://github.com/tom5454/Toms-Mod/wiki/Coke-Oven)
  * [Blast Furnace](https://github.com/tom5454/Toms-Mod/wiki/Blast-Furnace)
+ * [Electrolyzer](https://github.com/tom5454/Toms-Mod/wiki/Electrolyzer)
+ * [Centrifuge](https://github.com/tom5454/Toms-Mod/wiki/Centrifuge)
  * [Refinery](https://github.com/tom5454/Toms-Mod/wiki/Refinery)
 * Items
  * [Big Note Book](https://github.com/tom5454/Toms-Mod/wiki/Big-Note-Book)
