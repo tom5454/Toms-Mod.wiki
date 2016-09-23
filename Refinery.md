@@ -22,8 +22,8 @@ You need:
 Inputs on the bottom layer on the sides.<br>
 Outputs on the back.
 ### Before merging:
-![Refinery](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/refinery1)
-![Refinery](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/refinery2)
-![Refinery](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/refinery3)
+![Refinery](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/refinery1.png)
+![Refinery](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/refinery2.png)
+![Refinery](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/refinery3.png)
 ### After:
-![Refinery](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/refinery4)
+![Refinery](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/refinery4.png)
