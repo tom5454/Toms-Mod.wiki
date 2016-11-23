@@ -13,6 +13,7 @@
  * [Refinery](https://github.com/tom5454/Toms-Mod/wiki/Refinery)
 * Items
  * [Big Note Book](https://github.com/tom5454/Toms-Mod/wiki/Big-Note-Book)
+ * [Circuit Crafting](https://github.com/tom5454/Toms-Mod/wiki/Circuit-Crafting)
 * [Energy System](https://github.com/tom5454/Toms-Mod/wiki/Energy-System)
 * World Generation
  * [Oil Lake](https://github.com/tom5454/Toms-Mod/wiki/Oil-Lake)
