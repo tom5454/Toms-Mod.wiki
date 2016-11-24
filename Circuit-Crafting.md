@@ -1,5 +1,5 @@
 # Circuit Crafting
-Images: WIP.
+![Aciding Circuits](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/aciding.png)
 ### Early game
 1. Draw the circuits in the reserach table with Circuit Drawing Pen.
 2. Drop the circuits in Sulfuric Acid(Made by mixer).
@@ -10,4 +10,7 @@ Images: WIP.
 2. Craft it into photoactive can and craft it with the circuit plates to make them photoactive.
 3. Put the circuit plates into the UV Lightbox.
 4. Drop the circuits in Sulfuric Acid(Made by mixer).
-5. Assemble the circuits in the soldering station.
+5. Assemble the circuits in the soldering station.<br>
+
+### UV Lightbox
+![UV Lightbox Gui](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/uvLightboxGui.png)
