@@ -1,0 +1,13 @@
+# Plastic Processor
+A multiblock machine which makes plastic from rubber, coal dust, and oils.
+### Recipe:
+1 Rubber
+1 Coal Dust
+2000mb Water
+100mb Kerosene(Made By [Refinery](https://github.com/tom5454/Toms-Mod/wiki/Refinery))
+100mb Kerosene(Made By [Refinery](https://github.com/tom5454/Toms-Mod/wiki/Refinery))
+## Structure:
+2x2x2 multiblock structure.
+![Layer1](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/plasticProcessor1.png)
+![Layer2](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/plasticProcessor2.png)
+![Completed](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/plasticProcessor3.png)
