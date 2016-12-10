@@ -1,8 +1,8 @@
 # Plastic Processor
 A multiblock machine which makes plastic from rubber, coal dust, and oils.
 ### Recipe:
-1 Rubber
-1 Coal Dust
+1 Rubber<br>
+1 Coal Dust<br>
 2000mb Water<br>
 100mb Kerosene(Made By [Refinery](https://github.com/tom5454/Toms-Mod/wiki/Refinery))<br>
 100mb Creosote Oil(Made By [Coke Oven](https://github.com/tom5454/Toms-Mod/wiki/Coke-Oven))<br>
