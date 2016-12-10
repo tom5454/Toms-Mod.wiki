@@ -11,6 +11,7 @@
  * [Electrolyzer](https://github.com/tom5454/Toms-Mod/wiki/Electrolyzer)
  * [Centrifuge](https://github.com/tom5454/Toms-Mod/wiki/Centrifuge)
  * [Refinery](https://github.com/tom5454/Toms-Mod/wiki/Refinery)
+ * [Plastic Processor](https://github.com/tom5454/Toms-Mod/wiki/Plastic-Processor)
 * Items
  * [Big Note Book](https://github.com/tom5454/Toms-Mod/wiki/Big-Note-Book)
  * [Circuit Crafting](https://github.com/tom5454/Toms-Mod/wiki/Circuit-Crafting)
