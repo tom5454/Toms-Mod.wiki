@@ -7,7 +7,7 @@ A multiblock machine which makes plastic from rubber, coal dust, and oils. It re
 * 100mb Kerosene(Made By [Refinery](https://github.com/tom5454/Toms-Mod/wiki/Refinery))<br>
 * 100mb Creosote Oil(Made By [Coke Oven](https://github.com/tom5454/Toms-Mod/wiki/Coke-Oven))<br>
 * 50mb LPG(Made By [Refinery](https://github.com/tom5454/Toms-Mod/wiki/Refinery))<br>
-Equals 1 Plastic Sheet
+Equals 1 Plastic Sheet<br>
 ## Structure:
 2x2x2 multiblock structure.
 ![Layer1](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/plasticProcessor1.png)
