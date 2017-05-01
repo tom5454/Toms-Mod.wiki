@@ -1,5 +1,5 @@
 ![Soldering Station](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/solderingStation.png)
-### Soldering Station
+# Soldering Station
 The soldering station is used for creating circuits and advanced electrical items. It requires steam to operate. It works like the crafting in the [Research Table](https://github.com/tom5454/Toms-Mod/wiki/Research-Table). Also this machine requires soldering alloy.<br>
 **Gui**:<br>
 ![Soldering Station Gui](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/solderingStationGui.png)<br>
