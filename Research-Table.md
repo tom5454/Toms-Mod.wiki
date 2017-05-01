@@ -1,5 +1,5 @@
 ![Research Table Screenshot](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchTable.png)<br>
-### Research Table
+# Research Table
 The research table allows you to discover new technologies as you progress through the game.
 Each research requires some research materials to submit and it takes time to complete the research.
 All the completed researches are saved to the player's name.<br>
@@ -17,8 +17,8 @@ Place down one research table block, and use an other one on it.<br>
 6. Research Items<br>
 7. Crafting Grid<br>
 8. Crafting Output<br>
-9. Crafting Secondary Output<br>
-**Researching**:<br>
+9. Crafting Secondary Output
+## Researching:<br>
 Selecting a research:<br>
 1. Open up the research selection list<br>![Research List Button](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchListButton.png)<br>
 2. Choose the research.<br>![Research List](https://github.com/tom5454/Toms-Mod/blob/master/screenshots/researchList.png)<br>
